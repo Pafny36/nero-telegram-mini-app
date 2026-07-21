@@ -1,0 +1,9 @@
+{
+  "agent": "claude-code",
+  "skills": ["ui-ux-pro-max-skill", "taste-skill"],
+  "parallel_sessions": 2,
+  "options": {
+    "context_optimizer": "claude-context",
+    "budget_monitor": "ccusage"
+  }
+}

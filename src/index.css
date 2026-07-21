@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --nero-black: #0a0a0a;
+  --nero-ink: #171717;
+  --nero-muted: #8a8a86;
+  --nero-line: rgba(10, 10, 10, 0.1);
+  --nero-line-soft: rgba(10, 10, 10, 0.06);
+  --nero-canvas: #ffffff;
+  color-scheme: light;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background: var(--nero-canvas);
+  margin: 0;
+}
+
+body {
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  color: var(--nero-ink);
+  overscroll-behavior-y: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-serif-display {
+  font-family: "Instrument Serif", Georgia, serif;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@keyframes nero-check {
+  0% {
+    stroke-dashoffset: 48;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+.animate-nero-check {
+  stroke-dasharray: 48;
+  stroke-dashoffset: 48;
+  animation: nero-check 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.15s forwards;
+}
